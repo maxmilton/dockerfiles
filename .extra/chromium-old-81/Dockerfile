@@ -1,6 +1,6 @@
 # Chromium Browser OLD VERSION 81
 
-FROM alpine:3.11@sha256:bcae378eacedab83da66079d9366c8f5df542d7ed9ab23bf487e3e1a8481375d
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 RUN set -xe \
   && addgroup -g 6008 -S chromium-old-81 \
